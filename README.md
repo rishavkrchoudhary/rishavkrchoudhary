@@ -6,7 +6,7 @@ I am a **Java Full-Stack Developer** specialized in building scalable, microserv
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** Java, C++, JavaScript, SQL
+- **Languages:** Java, C++, Python, JavaScript, SQL
 - **Backend Frameworks:** Spring Boot, Spring Framework, Spring MVC, Spring Data JPA, Hibernate, REST APIs
 - **Microservices Ecosystem:** Spring Cloud (Eureka Service Discovery, Config Server, API Gateway, OpenFeign)
 - **Security:** Spring Security with JWT Authentication
